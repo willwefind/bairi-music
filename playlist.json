@@ -1,0 +1,44 @@
+{
+  "songs": [
+    {
+      "title": "The Sixth Stanza",
+      "file": "the-sixth-stanza.mp3"
+    },
+    {
+      "title": "A Table Without Unison",
+      "file": "a-table-without-unison.mp3"
+    },
+    {
+      "title": "Before the Windows Close",
+      "file": "before-the-windows-close.mp3"
+    },
+    {
+      "title": "Canticle of the White Reeds",
+      "file": "canticle-of-the-white-reeds.mp3"
+    },
+    {
+      "title": "May Your Name Be Ever Lovely",
+      "file": "may-your-name-be-ever-lovely.mp3"
+    },
+    {
+      "title": "The Dance of Bare Bones",
+      "file": "the-dance-of-bare-bones.mp3",
+      "repo": "bairi-music-2"
+    },
+    {
+      "title": "Between Two Rains",
+      "file": "between-two-rains.mp3",
+      "repo": "bairi-music-2"
+    },
+    {
+      "title": "The First Singing of the Wind Frames",
+      "file": "the-first-singing-of-the-wind-frames.mp3",
+      "repo": "bairi-music-2"
+    },
+    {
+      "title": "The Second Branch",
+      "file": "the-second-branch.mp3",
+      "repo": "bairi-music-2"
+    }
+  ]
+}
