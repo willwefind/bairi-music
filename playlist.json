@@ -1,44 +1,100 @@
 {
+  "title": "LUCCIA · Musica Mundi",
+  "zh": "卢契亚 · 世界之歌",
+  "cover": "cover.webp",
   "songs": [
     {
       "title": "The Sixth Stanza",
-      "file": "the-sixth-stanza.mp3"
+      "file": "the-sixth-stanza.mp3",
+      "zh": "空白的第六节",
+      "from": "卢契亚 · 伊莎和海客萨菲试着转写的海歌",
+      "from_en": "Luccia · a sea-song, set down for the shore",
+      "sec": 265
     },
     {
       "title": "A Table Without Unison",
-      "file": "a-table-without-unison.mp3"
+      "file": "a-table-without-unison.mp3",
+      "zh": "无合声之席",
+      "from": "远方 · 某座岛上的宴席轮唱",
+      "from_en": "Far away · a feast-song from an island, one voice at a time",
+      "sec": 218
     },
     {
       "title": "Before the Windows Close",
-      "file": "before-the-windows-close.mp3"
+      "file": "before-the-windows-close.mp3",
+      "zh": "尚未封窗",
+      "from": "卢契亚 · 新音乐厅里，贝琳还在排的新曲",
+      "from_en": "Luccia · Belin's new piece, still in rehearsal at the new music hall",
+      "sec": 258
     },
     {
       "title": "Canticle of the White Reeds",
-      "file": "canticle-of-the-white-reeds.mp3"
+      "file": "canticle-of-the-white-reeds.mp3",
+      "zh": "白苇之歌",
+      "from": "远方 · 白苇水泽花盛时的唱诵",
+      "from_en": "Far away · sung in the White Reeds when the flowers open",
+      "sec": 268
     },
     {
       "title": "May Your Name Be Ever Lovely",
-      "file": "may-your-name-be-ever-lovely.mp3"
+      "file": "may-your-name-be-ever-lovely.mp3",
+      "zh": "愿你的名字长久悦耳",
+      "from": "卢契亚 · 婚礼祝词的一种唱法",
+      "from_en": "Luccia · a wedding blessing, sung",
+      "sec": 284
     },
     {
       "title": "The Dance of Bare Bones",
       "file": "the-dance-of-bare-bones.mp3",
-      "repo": "bairi-music-2"
+      "repo": "bairi-music-2",
+      "zh": "裸骨之舞",
+      "from": "卢契亚 · 下城给骨相舞写的小曲",
+      "from_en": "Luccia · a lower-town tune for the dance of bones",
+      "sec": 252
     },
     {
       "title": "Between Two Rains",
       "file": "between-two-rains.mp3",
-      "repo": "bairi-music-2"
+      "repo": "bairi-music-2",
+      "zh": "两场雨之间",
+      "from": "远方 · 合雨诸居的雨季歌谣",
+      "from_en": "Far away · a rainy-season song of the rain-joined dwellings",
+      "sec": 319
     },
     {
       "title": "The First Singing of the Wind Frames",
       "file": "the-first-singing-of-the-wind-frames.mp3",
-      "repo": "bairi-music-2"
+      "repo": "bairi-music-2",
+      "zh": "风框初鸣",
+      "from": "远方 · 悬巢岭外一座风季教堂",
+      "from_en": "Far away · a wind-season chapel beyond the Hanging Nests",
+      "sec": 343
     },
     {
       "title": "The Second Branch",
       "file": "the-second-branch.mp3",
-      "repo": "bairi-music-2"
+      "repo": "bairi-music-2",
+      "zh": "种下的第二枝",
+      "from": "远方 · 长历园圃一代代续写的家宴曲",
+      "from_en": "Far away · a family feast-song of the long-calendar orchards, added to by each generation",
+      "sec": 338
+    },
+    {
+      "title": "The Last Echo of the Quiet Interval",
+      "file": "the-last-echo-of-the-quiet-interval.mp3",
+      "repo": "bairi-music-2",
+      "zh": "岩下静时的末响",
+      "from": "远方 · 西岭岩下城镇静时末段的凿乐",
+      "from_en": "Far away · chisel-music at the end of the quiet hours, under the western ridge",
+      "sec": 360
+    },
+    {
+      "title": "A Song No One Has Heard Entirely",
+      "file": "a-song-no-one-has-heard-entirely.mp3",
+      "zh": "没人听完的鲸歌",
+      "from": "远方 · 沿岸乐师借长歌残句写的曲子",
+      "from_en": "Far away · a coastal tune made from fragments of the long whale-song",
+      "sec": 432
     }
   ]
 }
